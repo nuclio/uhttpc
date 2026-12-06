@@ -1,3 +1,3 @@
 module github.com/nuclio/uhttpc
 
-go 1.23.8
+go 1.27.4
